@@ -1,16 +1,19 @@
+<!-- Author: Eric Login-->
 <!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="utf-8" >
         <title>Login page</title>
         <link rel="stylesheet" href="style.css">
+        <script src="example.js"></script>
+
     </head>
 
     <body>
         <h1>UMBC Online Grocery Store</h1>
 
         <h2>Student Login</h2>
-        <form action = "groceries.html" method="get">
+        <form action="login.php" method="get">
             <label for="email">Enter UMBC Email:</label>
             <input type="email" id="email" name="email" required>
             <br/>
@@ -18,10 +21,12 @@
             <label for="password">Enter Password:</label>
             <input type="password" id="password" name="password" required>
             <br/>
-
+            
             <input type="submit" value="Login">
         </form>
-        
+
+        <p>Don't have an account? <a href="signup.html">Register</a></p>
+
     </body>
 
 </html>
