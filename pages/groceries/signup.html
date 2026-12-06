@@ -1,27 +1,32 @@
-<!-- Author: Eric Sign Up-->
+<!-- Author: Eric Sign Up (HTML); Tony (JavaScript validation + Ajax) -->
 <!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="utf-8" >
         <title>Sign Up page</title>
         <link rel="stylesheet" href="style.css">
+        <script src="auth.js"></script>
     </head>
 
     <body>
         <h1>UMBC Online Grocery Store</h1>
 
         <h2>Student Sign Up</h2>
-        <form action = "signup.php" method="get">
+        <form id="signup-form" action="signup.php" method="get" novalidate>
             <label for="name">Enter Full Name:</label>
             <input type="text" id="name" name="name" required>
+            <span id="name-error"></span>
             <br/>
 
             <label for="email">Enter UMBC Email:</label>
             <input type="email" id="email" name="email" required>
+            <span id="email-status"></span>
+            <span id="email-error"></span>
             <br/>
 
             <label for="password">Create Password:</label>
             <input type="password" id="password" name="password" required>
+            <span id="password-error"></span>
             <br/>
 
             <input type="submit" value="Sign Up">

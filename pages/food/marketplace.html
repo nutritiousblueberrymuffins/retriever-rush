@@ -7,6 +7,7 @@
 
     <link rel="stylesheet" href="../../assets/styles.css">
     <link rel="stylesheet" href="../../assets/indexheader.css">
+    <script src="marketplace.js"></script>
 </head>
 
 
@@ -18,7 +19,7 @@
         <li><a href="index.html">Retriever Rush</a></li>
         <li><a href="menu.html">Browse Food (wip)</a></li>
 
-        <li><a href="index.html">Student Market</a></li>
+        <li><a href="../supplies/supplies.html">Student Market</a></li>
         
         <li><a href="../groceries/login.html">Login</a></li>
         <li><a href="../groceries/signup.html">Sign Up</a></li>
@@ -47,10 +48,12 @@
         Get back to what matters.
       </p>
 
-      <form class="food-search" action="marketplace.php" method="GET">
-        <label for="food-query" name="username"> 🔍 Find Food or restaurant </label>
-        <input type="text" name="food-query">
+      <form class="food-search" id="food-search-form" action="marketplace.php" method="GET" novalidate>
+        <label for="food-query"> 🔍 Find Food or restaurant </label>
+        <input type="text" id="food-query" name="food-query" autocomplete="off">
         <button type="submit" > Find food</button>
+        <p id="search-error"></p>
+        <ul id="suggestions"></ul>
       </form>
 
       

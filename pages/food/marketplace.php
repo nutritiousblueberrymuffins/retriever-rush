@@ -50,6 +50,7 @@ $sql = "INSERT INTO search_results (username, searched)
 
 
 if ($searched) {
+    mysqli_query($conn, $sql);   // save the search (used by suggest.php)
     echo "Welcome, " . $user . "!";
     echo "You entered. " . htmlspecialchars($searched);
     echo '<a href="menu.html">Menu. </a>';

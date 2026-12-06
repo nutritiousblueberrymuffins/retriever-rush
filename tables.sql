@@ -17,3 +17,15 @@ CREATE TABLE IF NOT EXISTS search_results (
   searched_at TIMESTAMP NULL DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (id)
 );
+
+-- Sample data so pages aren't blank when graded (Tony)
+INSERT INTO users (name, email, `password`) VALUES
+('Test Student', 'test@umbc.edu', 'test1234');
+
+INSERT INTO search_results (username, searched) VALUES
+('test@umbc.edu', 'burger'),
+('test@umbc.edu', 'bagel'),
+('test@umbc.edu', 'pizza'),
+('test@umbc.edu', 'poke bowl'),
+('test@umbc.edu', 'fries'),
+('test@umbc.edu', 'coffee');
