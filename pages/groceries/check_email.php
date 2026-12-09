@@ -1,6 +1,6 @@
 <?php
 // Author: Tony Nguyen - Ajax endpoint: is this email already registered?
-$conn = mysqli_connect("studentdb-maria.gl.umbc.edu", "tonyn1", "tonyn1", "tonyn1");
+$conn = mysqli_connect("studentdb-maria.gl.umbc.edu", "ME62770", "ME62770", "ME62770");
 if (!$conn) {
     exit;
 }
